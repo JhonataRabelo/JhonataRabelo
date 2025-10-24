@@ -1,4 +1,4 @@
-# 👩🏻‍💻 Jhonata Rabelo
+# Jhonata Rabelo
 
 **`Analista de Dados Formado 🔧`**
 
